@@ -1,4 +1,4 @@
-<img width="1106" height="127" alt="logo-v2" src="https://github.com/user-attachments/assets/665d9a8a-720e-4f2e-85e5-a7c6c07766fd" />
+<img width="1953" height="166" alt="Apacheta_PISLM_CI_UNEP_GEF" src="https://github.com/user-attachments/assets/38f82f70-9929-4cf6-81e8-1eb0b0f45e57" />
 
 # Land Productivity Dynamics Maps Comparison Tool – DEMO for Haiti
 
